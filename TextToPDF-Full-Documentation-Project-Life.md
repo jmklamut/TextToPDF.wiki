@@ -1,4 +1,3 @@
-#TextToPDF Full Documentation/Project Life
 ## Table of Contents
 - [Introduction](#Introduction)
 - [Setup](#setup)
