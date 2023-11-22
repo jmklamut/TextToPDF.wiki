@@ -1,11 +1,6 @@
 ## Table of Contents
-- [Introduction](#Introduction)
 - [Setup](#setup)
 - [Section 3](#section-3)
-
-## Introduction
-
-The inspiration of this application stems from a close friend. As a lawyer, they encountered the challenge of preparing well-documented text messages for presentation in court to advocate for their clients. While existing apps do offer text-to-PDF conversion, they often fall short in terms of the precise format and style required for legal acceptability. Consequently, my friend resorted to the process of manually emailing images of text conversations to themselves, transforming these snapshots into court-appropriate PDFs. It begs the question: What if there were an app designed specifically for this purpose? I set out on creating an android app for my friend all while taking proper documentation.
 
 ## Setup/Installation
 For this project, I wanted to use React as it is a very sought after in the field of software development. I went to the React Native website([An Internal Link](https://reactnative.dev/docs/environment-setup)) and followed the installation steps I summarized down below.
