@@ -1,5 +1,5 @@
 ## Table of Contents
--[Introduction](#Introduction)
+- [Introduction](#Introduction)
 - [Setup](#setup)
 - [Section 3](#section-3)
 
