@@ -1,7 +1,7 @@
 ## Table of Contents
 - [Introduction](#Introduction)
 - [Setup](#setup)
-- [Section 3](#section-3)
+- [Access](#Getting Access to Text Messages)
 
 ## Introduction
 The inspiration of this application stems from a close friend. As a lawyer, they encountered the challenge of preparing well-documented text messages for presentation in court to advocate for their clients. While existing apps do offer text-to-PDF conversion, they often fall short in terms of the precise format and style required for legal acceptability. Consequently, my friend resorted to the process of manually emailing images of text conversations to themselves, transforming these snapshots into court-appropriate PDFs. It begs the question: What if there were an app designed specifically for this purpose? I set out on creating an android app for my friend all while taking proper documentation.
@@ -20,5 +20,18 @@ After following these steps you should have a similar window as seen in the imag
 ![image](https://github.com/jmklamut/TextToPDF/assets/60929205/922c4159-5abf-4792-a72f-823400a140bf)
 
 
-## Section 3
-Content for Section 3...
+## Accessing Text Messages/Rooting a Phone
+The first problem when accessing text messages is security. With this being said, this leaves the app with some constraints:
+
+1. This app will only work on android apps because I am only able to access the root directory of an android phone through Windows
+1. This app will only work on rooted phones due to permission restrictions.
+
+The next question is how do root your android device? Thankfully for my project, I am working on an Android Virtual Device that is preinstalled with Google API's so my emulator came "pre-rooted". However, I took the time to learn how to root a phone that doesn't utilize these API's. The best way to root your phone is to first download Magisk on your phone. You can download the app by following the instructions in this github repository: 
+[![image](https://github.com/jmklamut/TextToPDF/assets/60929205/c16cef10-c005-4b6c-a059-8a815fa97400)](https://github.com/newbit1/rootAVD)
+
+Once you have that set up, make sure that the phone setting is in debugger mode by going to Settings -> About -> Click on Build Number 7 times
+After that, go to System -> Debugger Options -> turn on USB Debugging
+![debugger options](https://github.com/jmklamut/TextToPDF/assets/60929205/d8cc5ee6-d79a-4e2e-b39b-ea71b00c97e9)
+
+Additionally, make sure to turn on [SharedUID] Shell in the SuperUser section of Magisk to be able to communicate as a root user in a adb shell
+![superuser](https://github.com/jmklamut/TextToPDF/assets/60929205/571f4aa8-76a5-4fc8-ba64-4d526acf2083)
