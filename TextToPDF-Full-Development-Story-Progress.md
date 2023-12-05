@@ -35,6 +35,8 @@ After that, go to System -> Debugger Options -> turn on USB Debugging. Additiona
 ![debugger options](https://github.com/jmklamut/TextToPDF/assets/60929205/d8cc5ee6-d79a-4e2e-b39b-ea71b00c97e9)
 ![superuser](https://github.com/jmklamut/TextToPDF/assets/60929205/571f4aa8-76a5-4fc8-ba64-4d526acf2083)
 
+
+
 Using the command line, I use a shell to access the phones internal files. After typing "adb shell" then "su" into a terminal, I gain root access to all files on my android emulator. I then typed in the following cd commands to find the text messages:
 
 1. cd data
