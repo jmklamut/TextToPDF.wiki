@@ -48,5 +48,5 @@ This is where I ran onto a problem, the message data is stored in a file called 
 
 ![FailedTextMessageAccess](https://github.com/jmklamut/TextToPDF/assets/60929205/85a4910e-8325-4744-bac4-2f7abb82a2ff)
 
-The solution I came up with is to use SQLite which comes with most android phones. If not, you can download it from there official website: (https://www.sqlite.org/download.html) and then type "adb push 'path of sqlite3' 'path you want to store sqlite3 on phone'".
+The solution I came up with is to use SQLite which comes with most android phones. If not, you can download it from there official website: (https://www.sqlite.org/download.html) and then type "adb push (path of sqlite3) (path you want to store sqlite3 on phone)".
 
