@@ -30,10 +30,9 @@ The next question is how do root your android device? Thankfully for my project,
 (https://github.com/newbit1/rootAVD)
 
 Once you have that set up, make sure that the phone setting is in debugger mode by going to Settings -> About -> Click on Build Number 7 times
-After that, go to System -> Debugger Options -> turn on USB Debugging
+After that, go to System -> Debugger Options -> turn on USB Debugging. Additionally, make sure to turn on [SharedUID] Shell in the SuperUser section of Magisk to be able to communicate as a root user in a adb shell
 
 ![debugger options](https://github.com/jmklamut/TextToPDF/assets/60929205/d8cc5ee6-d79a-4e2e-b39b-ea71b00c97e9)
-
-Additionally, make sure to turn on [SharedUID] Shell in the SuperUser section of Magisk to be able to communicate as a root user in a adb shell
-
 ![superuser](https://github.com/jmklamut/TextToPDF/assets/60929205/571f4aa8-76a5-4fc8-ba64-4d526acf2083)
+
+
