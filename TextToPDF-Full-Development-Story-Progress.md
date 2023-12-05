@@ -27,7 +27,7 @@ The first problem when accessing text messages is security. With this being said
 1. This app will only work on rooted phones due to permission restrictions.
 
 The next question is how do root your android device? Thankfully for my project, I am working on an Android Virtual Device that is preinstalled with Google API's so my emulator came "pre-rooted". However, I took the time to learn how to root a phone that doesn't utilize these API's. The best way to root your phone is to first download Magisk on your phone. You can download the app by following the instructions in this github repository: 
-[![image](https://github.com/jmklamut/TextToPDF/assets/60929205/c16cef10-c005-4b6c-a059-8a815fa97400)](https://github.com/newbit1/rootAVD)
+(https://github.com/newbit1/rootAVD)
 
 Once you have that set up, make sure that the phone setting is in debugger mode by going to Settings -> About -> Click on Build Number 7 times
 After that, go to System -> Debugger Options -> turn on USB Debugging
