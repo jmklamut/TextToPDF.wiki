@@ -50,3 +50,6 @@ This is where I ran onto a problem, the message data is stored in a file called 
 
 The solution I came up with is to use SQLite which comes with most android phones. If not, you can download it from there official website: (https://www.sqlite.org/download.html) and then type "adb push (path of sqlite3) (path you want to store sqlite3 on phone)".
 
+After this you can use SQlite3 by typing "sqlite3 (db file)". Using sqlite3, I was able to access test message information along with message details.
+
+![textaccess](https://github.com/jmklamut/TextToPDF/assets/60929205/72917320-7c51-40dd-a9bc-f482767659c8)
