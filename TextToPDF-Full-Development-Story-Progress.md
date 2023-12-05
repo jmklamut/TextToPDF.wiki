@@ -30,9 +30,21 @@ The next question is how do root your android device? Thankfully for my project,
 (https://github.com/newbit1/rootAVD)
 
 Once you have that set up, make sure that the phone setting is in debugger mode by going to Settings -> About -> Click on Build Number 7 times
-After that, go to System -> Debugger Options -> turn on USB Debugging. Additionally, make sure to turn on [SharedUID] Shell in the SuperUser section of Magisk to be able to communicate as a root user in a adb shell
+After that, go to System -> Debugger Options -> turn on USB Debugging. Additionally, make sure to turn on [SharedUID] Shell in the SuperUser section of Magisk to be able to communicate as a root user in a adb shell. Once you have done the these steps your phone should be rooted!
 
 ![debugger options](https://github.com/jmklamut/TextToPDF/assets/60929205/d8cc5ee6-d79a-4e2e-b39b-ea71b00c97e9)
-![superuser](https://github.com/jmklamut/TextToPDF/assets/60929205/571f4aa8-76a5-4fc8-ba64-4d526acf2083)
+![superuser](https://github.com/jmklamut/TextToPDF/assets/60929205/571f4aa8-76a5-4fc8-ba64-4d526acf2083
 
+Using the command line, I use a shell to access the phones internal files. After typing "adb shell" then "su" into a terminal, I gain root access to all files on my android emulator. I then typed in the following cd commands to find the text messages:
+
+1. cd data
+1. cd data
+1. cd com.android.providers.telephony
+1. cd databases
+
+This is where I ran onto a problem, the message data is stored in a file called mmssms.db which is a db database. I tried to open it using cat but I get the the gibberish in the photo provided.
+
+![FailedTextMessageAccess](https://github.com/jmklamut/TextToPDF/assets/60929205/85a4910e-8325-4744-bac4-2f7abb82a2ff)
+
+The solution I came up with is to use SQLite which comes with most android phones. If not, you can download it from there official website: (https://www.sqlite.org/download.html) and then type "adb push <path of sqlite3> <path you want to store sqlite3 on phone>".
 
