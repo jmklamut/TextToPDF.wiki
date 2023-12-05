@@ -33,7 +33,7 @@ Once you have that set up, make sure that the phone setting is in debugger mode 
 After that, go to System -> Debugger Options -> turn on USB Debugging. Additionally, make sure to turn on [SharedUID] Shell in the SuperUser section of Magisk to be able to communicate as a root user in a adb shell. Once you have done the these steps your phone should be rooted!
 
 ![debugger options](https://github.com/jmklamut/TextToPDF/assets/60929205/d8cc5ee6-d79a-4e2e-b39b-ea71b00c97e9)
-![superuser](https://github.com/jmklamut/TextToPDF/assets/60929205/571f4aa8-76a5-4fc8-ba64-4d526acf2083
+![superuser](https://github.com/jmklamut/TextToPDF/assets/60929205/571f4aa8-76a5-4fc8-ba64-4d526acf2083)
 
 Using the command line, I use a shell to access the phones internal files. After typing "adb shell" then "su" into a terminal, I gain root access to all files on my android emulator. I then typed in the following cd commands to find the text messages:
 
