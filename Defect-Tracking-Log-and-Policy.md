@@ -1,8 +1,12 @@
-# Numbering Policy 1.1. Issue Numbering
+## 1. Numbering Policy 
+
+###1.1. Issue Numbering
 
 All defects and issues in GitHub will be assigned a unique issue number. The issue numbering format will follow the pattern: `[Project Abbreviation]-[Issue Number]`, for example, `PROJ-123`. The project abbreviation should be concise and reflect the project's name or purpose. Issue numbers will be sequential, starting from 1 for each new project.
 
-## Tracking Policy 2.1. Defect Identification
+## 2.Tracking Policy 
+
+###2.1. Defect Identification
 
 Defects may be identified through various testing activities, code reviews, or reported by team members and stakeholders. Team members are responsible for promptly reporting identified defects by creating GitHub issues in the project's repository.
 
