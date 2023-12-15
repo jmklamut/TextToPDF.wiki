@@ -70,7 +70,6 @@ The context viewpoint of the Textidence software highlights the functionalities 
 ### 4.2.1  Use Case Description 
 
 If the user pushed the generate pdf button, our goal is to generate a pdf based on the previously selected phone number.
-
 Scenario:
 ---------------
 
