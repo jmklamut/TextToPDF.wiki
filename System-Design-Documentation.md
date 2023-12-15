@@ -65,5 +65,12 @@ This section introduces various design viewpoints for Textidence, aligning with 
 
 ## 4.2 Context Viewpoints
 
-The context viewpoint of the Centralized Traffic Control Center (CTC) and Signaling System for the Light Rail Transit System software highlights the functionalities offered by a design subject within a defined context. These services encompass functions that delineate the connections, interdependencies, and interactions between the system and its surroundings, including users and other involved stakeholders.  
+The context viewpoint of the Textidence software highlights the functionalities offered by a design subject within a defined context. These services encompass functions that delineate the connections, interdependencies, and interactions within the Textidence software
+
+### 4.2.1  Use Case Description 
+
+If the user pushed the generate pdf button, our goal is to generate a pdf based on the previously selected phone number.
+
+Scenario:
+---------------
 
