@@ -1,8 +1,11 @@
 **Note: As the creator of this app, I have created the requirements based on personal input as well as input from outside experts in the field applicable**
 
 1. [Introduction](#introduction)
+
   1.1 [Purpose](#purpose)
+
   1.2 [Scope](#Scope)
+
 2. [Objective](#objective)
   2.1 [Product Perspective](#product perspective)
   2.2 [Product Function](#product function)
