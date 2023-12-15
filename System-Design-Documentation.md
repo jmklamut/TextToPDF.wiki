@@ -83,5 +83,4 @@ Scenario:
 
 ### 4.2.2 Use Case Diagram
 
-
-
+![Use Case](https://github.com/jmklamut/TextToPDF/assets/60929205/11ea0371-605f-4be1-9d4d-82886cd2945b)
