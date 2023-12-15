@@ -94,3 +94,11 @@ The aim of the Logical viewpoint is to provide a comprehensive description of bo
 ### 4.3.1 Class Diagram
 
 ![Class Diagram](https://github.com/jmklamut/TextToPDF/assets/60929205/e317e0e7-d4ec-42b6-8141-a4d10f641e52)
+
+## 4.4 Dependency Viewpoint
+
+The Dependency viewpoint defines the connections and interactions between various entities. These connections encompass shared information, the sequence of execution, and the parameters used in interface.
+
+### 4.4 System Architecture
+
+![System Arch](https://github.com/jmklamut/TextToPDF/assets/60929205/bad7b21a-3184-4a87-8dd4-11e2c98e0c2a)
