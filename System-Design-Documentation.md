@@ -11,6 +11,8 @@
   4.1 [Introduction](#introduction)<br>
   4.2 [Context-Viewpoints](#context-viewpoints)<br>
       4.2.1[Use-Case-Description](#use-case-description)<br>
+      4.2.2[Use-Case-Description](#use-case-description)<br>
+
 
 # 1. Introduction
 
@@ -78,6 +80,8 @@ Scenario:
 1. Textidence searches through the number in the json element
 1. Textidence uses the dynamic html element to create the report
 1. Textidence sends the report to the android devices file system
+
+### 4.2.2 Use Case Diagram
 
 
 
