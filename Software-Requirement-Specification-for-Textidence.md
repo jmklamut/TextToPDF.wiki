@@ -8,9 +8,9 @@
   2.2 [Product-Function](#product-function)<br>
   2.3 [User-Characteristics](#user-characteristics)<br>
   2.4 [Constraints](#constraints)<br>
-4. [Usage](#usage)<br>
-5. [Configuration](#configuration)<br>
-6. [Examples](#examples)<br>
+3. [Specific-Requirements](#specific-requirements)<br>
+4. [Configuration](#configuration)<br>
+5. [Examples](#examples)<br>
 7. [FAQ](#faq)<br>
 8. [Contributing](#contributing)<br>
 9. [License](#license)<br>
@@ -44,6 +44,26 @@ The system caters to a diverse range of users. Those with a minimum qualificatio
 ### 2.4 Constraints
 
 - Textidence is only compatible with Android
-- The Android device must be rooted(See the 
+- The Android device must be rooted(See Full Development Documentation to learn how to root phone)
+
+### 3. Specific Requirements
+
+This section contains the functional requirements for the Textidence. Below are general requirements for the app.
+
+- The Textidence app shall provide a user-friendly interface for converting text messages into PDF format.
+
+- The app shall integrate seamlessly with the user's device, enabling easy access to text message data and supporting standard mobile device gestures for user interaction.
+
+- Textidence shall have a responsive and intuitive user interface, guiding users through the conversion process and providing clear feedback on the status of conversions.
+
+- The system shall employ error handling mechanisms to inform users of any issues during the conversion process and provide guidance on resolution.
+
+- Textidence shall undergo regular testing
+
+- The app shall adhere to industry-standard design patterns and architecture to ensure scalability, maintainability, and future extensibility.
+
+- Textidence shall provide documentation that identifies and explains the vital components of its architecture and design for reference and understanding.
+
+- The system shall identify and integrate any relevant Commercial Off-The-Shelf (COTS) products that enhance the functionality or security of the app.
 
 
