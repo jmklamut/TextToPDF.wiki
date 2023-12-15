@@ -4,14 +4,14 @@
   1.1 [Purpose](#purpose)<br>
   1.2 [Scope](#scope)<br>
 2. [Objective](#objective)
-  2.1 [Product-Perspective](#product-perspective)
-  2.2 [Product-Function](#product-function)
-4. [Usage](#usage)
-5. [Configuration](#configuration)
-6. [Examples](#examples)
-7. [FAQ](#faq)
-8. [Contributing](#contributing)
-9. [License](#license)
+  2.1 [Product-Perspective](#product-perspective)<br>
+  2.2 [Product-Function](#product-function)<br>
+4. [Usage](#usage)<br>
+5. [Configuration](#configuration)<br>
+6. [Examples](#examples)<br>
+7. [FAQ](#faq)<br>
+8. [Contributing](#contributing)<br>
+9. [License](#license)<br>
 
 ## 1. Introduction
 
