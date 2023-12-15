@@ -11,7 +11,10 @@
   4.1 [Introduction](#introduction)<br>
   4.2 [Context-Viewpoints](#context-viewpoints)<br>
       4.2.1[Use-Case-Description](#use-case-description)<br>
-      4.2.2[Use-Case-Description](#use-case-description)<br>
+      4.2.2[Use-Case-Diagram](#use-case-diagram)<br>
+  4.3 [Logical-Viewpoint](#logical-viewpoint)<br>
+      4.3.1[Class-Diagram](#class-diagram)<br>
+
 
 
 # 1. Introduction
@@ -40,7 +43,6 @@ IEEE. IEEE Std 1016-2009 IEEE Standard for Information Technology – System Des
 | Use Case Diagram                | A UML diagram depicting how users interact with the system.                                                                                                                                                                                                                                                                                                                                                                                     |
 | Class Diagram                   | A UML diagram illustrating the system's structure by displaying classes, their attributes, operations (or methods), and the relationships among them.                                                                                                                                                                                                                                                                                          |
 | Sequence Diagram                | A UML diagram representing a group of objects through lifelines and their time-based exchange of messages during interactions.                                                                                                                                                                                                                                                                                                                  |
-| Deployment Diagram              | A UML diagram that showcases relationships between the system's software and hardware components, and the physical distribution of processing, commonly used to visualize system hardware and software.                                                                                                                                                                                                                                       |
 | IEEE Standard                   | Refers to the International Electric Electronic Engineering Standards 1016.                                                                                                                                                                                                                                                                                                                                                                     |
 | SDD                             | An abbreviation for Software Design Description.                                                                                                                                                                                                                                                                                                                                                                                               |
 | SRS                             | An abbreviation for Software Requirement Specification.                                                                                                                                                                                                                                                                                                                                                                                        |
@@ -64,11 +66,11 @@ The development process of this software adheres to the IEEE 1016 standard. The 
 # 4. Design Viewpoints
 
 ## 4.1 Introduction 
-This section introduces various design viewpoints for Textidence, aligning with specific design concerns and design languages. Each viewpoint, including context, composition, logical, dependency, information, patterns, interface, structure, and interaction, is further detailed in the subsequent subsections.
+This section introduces various design viewpoints for Textidence, aligning with specific design concerns and design languages. Each viewpoint, including context, logical, dependency, information, patterns, interface, structure, and interaction, is further detailed in the subsequent subsections.
 
 ## 4.2 Context Viewpoints
 
-The context viewpoint of the Textidence software highlights the functionalities offered by a design subject within a defined context. These services encompass functions that delineate the connections, interdependencies, and interactions within the Textidence software
+The context viewpoint of Textidence highlights the functionalities offered by a design subject within a defined context. These services encompass functions that delineate the connections, interdependencies, and interactions within Textidence
 
 ### 4.2.1  Use Case Description 
 
@@ -84,3 +86,11 @@ Scenario:
 ### 4.2.2 Use Case Diagram
 
 ![Use Case](https://github.com/jmklamut/TextToPDF/assets/60929205/11ea0371-605f-4be1-9d4d-82886cd2945b)
+
+## 4.3 Logical Viewpoint
+
+The aim of the Logical viewpoint is to provide a comprehensive description of both existing and planned types, presenting them as classes and interfaces along with their static structural relationships. 
+
+### 4.3.1 Class Diagram
+
+![Class Diagram](https://github.com/jmklamut/TextToPDF/assets/60929205/e317e0e7-d4ec-42b6-8141-a4d10f641e52)
