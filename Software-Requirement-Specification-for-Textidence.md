@@ -11,3 +11,5 @@
 9. [License](#license)
 
 ## 1. Introduction
+
+The introductory section of the Software Requirements Specification (SRS) offers a comprehensive overview of the document, including its purpose, scope, definitions, acronyms, abbreviations, references, and a summary of its contents. This document's primary objective is to thoroughly examine and provide a detailed understanding of the Textidence system
