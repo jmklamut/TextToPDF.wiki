@@ -14,6 +14,10 @@
       4.2.2[Use-Case-Diagram](#use-case-diagram)<br>
   4.3 [Logical-Viewpoint](#logical-viewpoint)<br>
       4.3.1[Class-Diagram](#class-diagram)<br>
+  4.4 [Dependency-Viewpoint](#dependency-viewpoint)<br>
+      4.4.1[System-Architecture](#system-architecture)<br>
+  4.5 [Interface-Viewpoint](#interface-viewpoint)<br>
+      4.5.1[Textidence-UI](#textidence-ui)<br>
 
 
 
@@ -99,6 +103,14 @@ The aim of the Logical viewpoint is to provide a comprehensive description of bo
 
 The Dependency viewpoint defines the connections and interactions between various entities. These connections encompass shared information, the sequence of execution, and the parameters used in interface.
 
-### 4.4 System Architecture
+### 4.4.1 System Architecture
 
 ![System Arch](https://github.com/jmklamut/TextToPDF/assets/60929205/bad7b21a-3184-4a87-8dd4-11e2c98e0c2a)
+
+## 4.5 Interface Viewpoint
+
+In this section, the internal interface is defined. Textidence will have a user interface.
+
+### 4.5.1 Textidence UI
+
+![Interface](https://github.com/jmklamut/TextToPDF/assets/60929205/2c53ed68-e2e4-401d-bd09-f79f21b9a99b)
