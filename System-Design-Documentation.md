@@ -69,7 +69,11 @@ The context viewpoint of the Textidence software highlights the functionalities 
 
 ### 4.2.1  Use Case Description 
 
-If the user pushed the generate pdf button, our goal is to generate a pdf based on the previously selected phone number.
+If the user pushed the generate pdf button, our goal is to generate a pdf based on the previously selected phone number.<br> 
 Scenario:
----------------
+1. The user selects a number for the selected list
+1. Textidence pulls the sms database form the android device
+1. Textidence generates a json element
+1. Textidence searches through the number in the json element
+1. Textidence uses the dynamic html element to create the report
 
