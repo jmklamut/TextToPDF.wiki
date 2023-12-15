@@ -6,6 +6,8 @@
 2. [Objective](#objective)<br>
   2.1 [Product-Perspective](#product-perspective)<br>
   2.2 [Product-Function](#product-function)<br>
+  2.3 [User-Characteristics](#user-characteristics)<br>
+  2.4 [Constraints](#constraints)<br>
 4. [Usage](#usage)<br>
 5. [Configuration](#configuration)<br>
 6. [Examples](#examples)<br>
@@ -23,7 +25,25 @@ The objective of this app is to provide a way for the user to be able to generat
 
 ### 1.2 Scope
 
-In this subsection, we will delineate the specific software product, Textidence. We will expand upon the app's practical application, highlighting its associated advantages, objectives, and overarching goals in streamlining the process of converting text messages for legal use. Throughout this section, we will maintain consistency with analogous statements found in higher-level specifications. This SRS for Textidence will also specify why different approaches were discarded or chosen to best satisfy the user's need for a reliable and efficient text to PDF converter app.
+In this subsection, we will delineate the specific software product, Textidence. We will expand upon the app's practical application, highlighting its associated advantages, objectives, and overarching goals in streamlining the process of converting text messages for legal use. Throughout this section, we will maintain consistency with analogous statements found in higher-level specifications. 
 
 ## 2. Objective
+
+### 2.1 Product Perspective
+
+Textidence is designed as a specialized mobile application to address the need for a reliable and user-friendly text to PDF converter. As part of the broader landscape of productivity apps, Textidence stands out by focusing on providing legal professionals, individuals, and businesses with an efficient solution for converting text messages into PDF format.
+
+### 2.2 Product Functions
+
+The main and only function that Textidence provides is converting text messages into pdfs. The user has the flexibility to choose which phone number they would like to choose to convert there text message history. The pdf will then be stored in the users file system on there phone.
+
+### 2.3 User Characteristics 
+
+The system caters to a diverse range of users. Those with a minimum qualification of being able to read English along with being able to navigate an Android Phone should easily be able to use this app.
+
+### 2.4 Constraints
+
+- Textidence is only compatible with Android
+- The Android device must be rooted(See the 
+
 
