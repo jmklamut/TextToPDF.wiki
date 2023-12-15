@@ -4,6 +4,12 @@
   1.3 [Intended-Audience](#intended-audience)<br>
   1.4 [References](#references)<br>
 2. [Definitions](#definitions)<br>
+3. [Conceptual-model-for-Software-Design-Descriptions](#conceptual-model-for-software-design-descriptions)<br>
+  3.1 [Software-Design-in-Context](#software-design-in-context)<br>
+  3.2 [Software-Design-Descriptions-Within-the-Life-Cycle](#software-design-descriptions-within-the-life-cycle)<br> 
+4. [Design-Viewpoints](#design-viewpoints)<br>
+  4.1 [Introduction](#introduction)<br>
+  4.2 [Context-Viewpoints](#context-viewpoints)<br>
 
 # 1. Introduction
 
@@ -25,7 +31,7 @@ IEEE. IEEE Std 1016-2009 IEEE Standard for Information Technology – System Des
 
 # 2. Definitions
 
-| Term                            | Definition                                                                                                                                                                                                                                                                                                                                                                                                                                    |
+| Term                            | Definition                                                                                                                                                                                                                                                                                                                                                                                                                                |
 |---------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | Unified Modeling Language (UML) | A standardized visual modeling language used in software engineering to create diagrams and representations that describe and design systems, including their structure, behavior, and interactions. UML provides a common framework for developers, analysts, and stakeholders to communicate and document the various aspects of a system in a clear and systematic way.                                                                  |
 | Use Case Diagram                | A UML diagram depicting how users interact with the system.                                                                                                                                                                                                                                                                                                                                                                                     |
@@ -41,4 +47,23 @@ IEEE. IEEE Std 1016-2009 IEEE Standard for Information Technology – System Des
 | User                            | An individual desiring to use the system.                                                                                                                                                                                                                                                                                                                                                                                                     |
 | User Interface                  | The interface through which the system communicates with the user, gathering necessary information for its operation.                                                                                                                                                                                                                                                                                                                         |
 
+
+# 3. Conceptual model for Software Design Descriptions 
+
+## 3.1 Software Design in Context 
+
+The design approach for Textidence will follow an object-oriented and modular structure. The system will be developed using Typescript in conjunction with Visual Studios as the integrated development environment (IDE). It is crucial for the system to deliver accurate results promptly ensuring it can respond swiftly and accurately to user needs. This includes efficient user interface and user input recognition. Textidence is intended to be a mobile application compatible with android devices.
+
+## 3.2 Software Design Descriptions Within the Life Cycle 
+
+The development process of this software adheres to the IEEE 1016 standard. The key milestones of this system include requirements analysis, design description analysis, implementation, and final verification and validation. 
+
+# 4. Design Viewpoints
+
+## 4.1 Introduction 
+This section introduces various design viewpoints for Textidence, aligning with specific design concerns and design languages. Each viewpoint, including context, composition, logical, dependency, information, patterns, interface, structure, and interaction, is further detailed in the subsequent subsections.
+
+## 4.2 Context Viewpoints
+
+The context viewpoint of the Centralized Traffic Control Center (CTC) and Signaling System for the Light Rail Transit System software highlights the functionalities offered by a design subject within a defined context. These services encompass functions that delineate the connections, interdependencies, and interactions between the system and its surroundings, including users and other involved stakeholders.  
 
