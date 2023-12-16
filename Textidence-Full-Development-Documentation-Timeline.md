@@ -60,4 +60,8 @@ After this you can use SQlite3 by typing "sqlite3 (db file)". Using sqlite3, I w
 
 ## Parsing
 
-After retrieving the file using react-native-sqlite-storage, the next step is to parse through the database file. We can do this by using some react-native components. Using the react-native-sqlite-storage, we can execute sqlite commands in db files in a React Native component. Due to the fact that the sms db file compose of multiple tables, we have to specify which table we want the info from. After looking in the file manually, all the info that would be relative for a court case is in the SMS table. Therefore, we execute "Select * From SMS;". The next logical step is to store this info.
+After retrieving the file using react-native-sqlite-storage, the next step is to parse through the database file. We can do this by using some react-native components. Using the react-native-sqlite-storage, we can execute sqlite commands in db files in a React Native component. Due to the fact that the sms db file compose of multiple tables, we have to specify which table we want the info from. After looking in the file manually, all the info that would be relative for a court case is in the SMS table. Therefore, we execute "Select * From SMS;". The next logical step is to store this info. To do this, I created an empty list. As I parse through the database file, I push each row into the list. I then set this list to a global json varibale for the app to use anywhere in the program.
+
+![JSON](https://github.com/jmklamut/TextToPDF/assets/60929205/ba8907ff-49de-4a95-9ddd-0a1f14a2629a)
+
+
