@@ -15,23 +15,28 @@ You can find a high level description of this App by looking through the rest of
 
 ## Preliminary Design Verification
 
-To make sure this app actually would be possible to develop, I split up my design verification into three steps:
+To make sure this app actually would be possible to develop, I split up my design verification into four steps:
 1. Being able to retrieve text files from the phones system
 1. Being able to parse through the file in the phone
 1. Being able to create a pdf dynamically
 
-For the first step, I figured out that every android system has a sms database in there internal directory. However, in order to access the directory, you need to be able to root your Android phone. Thankfully, the emulator I was using was pre rooted but I figured out how to root your phone regardless using an app called Magisk. See Textidence Full Documentation for more info. I then used a react native component called 'react-native-sqlite-storage'. Using there openDatabase function, I was able to open a database file ready for SQLite commands. I confirmed this by printing the file success statement in the terminal. Through this process I learned that in order to open a file, you need to change some permission settings in the xml file of your device(see image). Once I figure out how to open database files, I went onto the next step of the preliminary design.
+For the first step, I figured out that every android system has a sms database in there internal directory. However, in order to access the directory, you need to be able to root your Android phone. Thankfully, the emulator I was using was pre rooted but I figured out how to root your phone regardless using an app called Magisk. See Textidence Full Documentation for more info. I then used a react native component called 'react-native-sqlite-storage'. Using there openDatabase function, I was able to open a database file ready for SQLite commands. I confirmed this by printing the file success statement in the terminal. Through this process I learned that in order to open a file, you need to change some permission settings in the xml file of your device(see image). Once I figure out how to open database files, I went onto the next step of the preliminary design.<br>
 
 ![Permission](https://github.com/jmklamut/TextToPDF/assets/60929205/705edf68-bb5a-4134-acfa-8a8d5263d8fb)
 
-For the second step, I tested being able to parse through a database. I learned that by also using 'react-native-sqlite-storage', you can write SQLite commands in a react native component. So for testing, I first started w
+For the second step, I tested being able to parse through a database. I learned that by also using 'react-native-sqlite-storage', you can write SQLite commands in a react native component. I tested this component by taking a db file and printing the content of the db file after every function until I go the result I wanted. As seen in the photo, I parsed through every the file and print out every line. Once I printed the values I printed where as expected, I moved onto the third step of the preliminary design.<br>
 
+![test db](https://github.com/jmklamut/TextToPDF/assets/60929205/71e2059c-45cd-41e0-b55f-e114fff3af0a)
+![JSON](https://github.com/jmklamut/TextToPDF/assets/60929205/418e0101-dcfb-46d9-a37d-a64e935a3c89)
+
+For the third step of the preliminary design, I tested being able to generate a pdf file. Using the "react-native-html-to-pdf" library, I created a simple pdf by using the provided functions defined in the library. Unlike the other preliminary design steps, was a much quicker process. I also wanted to show the pdf to the user once it was generated so I found an additional npm called 'react-native-file-viewer'. With this library, I created a function that opens the pdf once it is generated. I created 
 
 ## Design Implementation
 
 
 - Provide an overview of the overall system.
-- List all relevant subcomponents developed/used.
+- List all r
+- elevant subcomponents developed/used.
 - Discuss notable aspects of your design or design practices.
 - Explain your design process and challenges faced.
 
