@@ -2,6 +2,10 @@
 - [Introduction](#Introduction)
 - [Setup](#setup)
 - [Accessing Text Messages/Rooting a Phone](#Accessing-Text-Messages/Rooting-a-Phone)
+- [Parsing](#parsing)
+- [Creating-the-UI](#creating-the-ui)
+- [Generating-The-Pdf](#generating-the-pdf)
+- [Conclusion](#conclusion)
 
 ## Introduction
 The inspiration of this application stems from a close friend. As a lawyer, they encountered the challenge of preparing well-documented text messages for presentation in court to advocate for their clients. While existing apps do offer text-to-PDF conversion, they often fall short in terms of the precise format and style required for legal acceptability. Consequently, my friend resorted to the process of manually emailing images of text conversations to themselves, transforming these snapshots into court-appropriate PDFs. It begs the question: What if there were an app designed specifically for this purpose? I set out on creating an android app for my friend all while taking proper documentation.
@@ -53,3 +57,7 @@ The solution I came up with is to use SQLite which comes with most android phone
 After this you can use SQlite3 by typing "sqlite3 (db file)". Using sqlite3, I was able to access test message information along with message details.
 
 ![textaccess](https://github.com/jmklamut/TextToPDF/assets/60929205/72917320-7c51-40dd-a9bc-f482767659c8)
+
+## Parsing
+
+After retrieving the file using react-native-sqlite-storage, the next step is to parse through the database file. We can do this by using some react-native components. Using the react-native-sqlite-storage, we can execute sqlite commands in db files in a React Native component. Due to the fact that the sms db file compose of multiple tables, we have to specify which table we want the info from. After looking in the file manually, all the info that would be relative for a court case is in the SMS table. Therefore, we execute "Select * From SMS;". The next logical step is to store this info.
