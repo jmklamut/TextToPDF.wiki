@@ -18,6 +18,8 @@
       4.4.1[System-Architecture](#system-architecture)<br>
   4.5 [Interface-Viewpoint](#interface-viewpoint)<br>
       4.5.1[Textidence-UI](#textidence-ui)<br>
+  4.6 [Interaction-Viewpoint](#interaction-viewpoint)<br>
+      4.6.1[Sequence-Diagram](#sequence-diagram)<br>
 
 
 
@@ -70,7 +72,7 @@ The development process of this software adheres to the IEEE 1016 standard. The 
 # 4. Design Viewpoints
 
 ## 4.1 Introduction 
-This section introduces various design viewpoints for Textidence, aligning with specific design concerns and design languages. Each viewpoint, including context, logical, dependency, information, patterns, interface, structure, and interaction, is further detailed in the subsequent subsections.
+This section introduces various design viewpoints for Textidence, aligning with specific design concerns and design languages. Each viewpoint, including context, logical, dependency, information, patterns, interface, and interaction, is further detailed in the subsequent subsections.
 
 ## 4.2 Context Viewpoints
 
@@ -114,3 +116,11 @@ In this section, the internal interface is defined. Textidence will have a user 
 ### 4.5.1 Textidence UI
 
 ![Interface](https://github.com/jmklamut/TextToPDF/assets/60929205/2c53ed68-e2e4-401d-bd09-f79f21b9a99b)
+
+## 4.6 Interaction Viewpoint
+
+In this section we will explore the interactions and communication flows within Textidence, addressing how data and control signals are exchanged between different components. 
+
+### 4.6.1 Sequence Diagram
+
+![Seq](https://github.com/jmklamut/TextToPDF/assets/60929205/d8063fda-4dc0-436b-b872-fca107f45d4f)
