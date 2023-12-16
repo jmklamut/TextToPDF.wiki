@@ -76,10 +76,16 @@ The top section of the app introduces a blue-colored title area, proudly display
 
 Directly below the title section lies a button container housing the key action button, labeled "Generate PDF." This button, with its light blue background, applied padding, and rounded corners, is centered within the container. In react, I had to use a TouchableOpacity element and set the onPress property to the function I called handleButtonClick which generates the pdf.
 
-An integral component of the user interface, the Dropdown element, allowing users to select a phone number from the loaded SMS data. I found this dropdown component from an outside source in npm called react-native-element-dropdown. The container requires a changing element in its value and onChange properties. This is were I took advantage of React's useState function which is essentially a changing variable. 
+An integral component of the user interface, the Dropdown element, allowing users to select a phone number from the loaded SMS data. I found this dropdown component from an outside source in npm called react-native-element-dropdown. The container requires a changing element in its value and onChange properties. This is were I took advantage of React's useState function which is essentially a changing variable. This variable will be essential when generating the pdf.
 
-All of these elements are styled using the stylesheets which are css snippets for html components. This allows flexibility between different elements.
+All of these elements are styled using the stylesheets which are css snippets for html components. This allows flexibility between different elements. To see the UI in action along with the app see the conclusion section of this page.
 
 ![Interface](https://github.com/jmklamut/TextToPDF/assets/60929205/7a77e6ee-172e-4c2f-ba2c-47a4dae4b42d)
 
+## Generate The Pdf
 
+In the final phase of the project, the UI integrates the functionality to generate PDF reports. When a user selects a phone number from the dropdown menu and triggers the "Generate PDF" button, the app initiates the generatePdf function. This function harnesses the capabilities of the npm library, "react-native-html-to-pdf." Upon execution, the generatePdf function filters through the JSON content obtained from the SMS database, focusing on the selected phone number. It extracts relevant data, line by line, creating a curated set of information. Subsequently, the function dynamically constructs an HTML element, incorporating data from the chosen phone number. These dynamically generated HTML elements are then integrated into the PDF report. Using "react-native-html-to-pdf", the app achieves a streamlined and efficient process of transforming user-selected data into a structured PDF document. The app will then display the pdf after generation for sharing or downloading. Furthermore, the pdf will be stored in the phones file system.
+
+
+![dynamic html](https://github.com/jmklamut/TextToPDF/assets/60929205/a5eb3476-7522-4b96-a41e-cf40b6dff591)
+![pdf generated](https://github.com/jmklamut/TextToPDF/assets/60929205/ddd1f430-decd-4e3e-8cf9-7008272b45b9)
