@@ -124,3 +124,30 @@ In this section we will explore the interactions and communication flows within 
 ### 4.6.1 Sequence Diagram
 
 ![Seq](https://github.com/jmklamut/TextToPDF/assets/60929205/d8063fda-4dc0-436b-b872-fca107f45d4f)
+
+## 4.7 Algorithm Viewpoint
+
+In this section we will discuss the algorithms and computational processes used within Textidence.
+
+### 4.7.1 Textidence Algorithms and Computational Table
+
+| App                            |                                                      |
+|--------------------------------|------------------------------------------------------|
+| Function                       | Generates the PDF, displays the phone numbers, and creates the JSON variable by parsing through a database |
+| Description                    | Using the DB file received from the Android phone and the number received from the user, generate a PDF |
+| Key Inputs                     | DB file, phone number                                   |
+| Key Outputs                    | PDF                                                  |
+| Side Effects                   | N/A                                                  |
+| Condition                      | Action                                               |
+| User clicks on button to generate PDF | Generate the PDF and store it in the Android phone   |
+
+| OpenDatabase                            |                                                      |
+|--------------------------------|------------------------------------------------------|
+| Function                       | Opens a database |
+| Description                    | Uses reacts native components to open an database|
+| Key Inputs                     ||
+| Key Outputs                    | Database File|
+| Side Effects                   | N/A                                                  |
+| Condition                      | Action                                               |
+|N/A|N/A|
+
