@@ -15,22 +15,20 @@ You can find a high level description of this App by looking through the rest of
 
 ## Preliminary Design Verification
 
-To make sure this app actually would be possible to develop, I split up my design verification into three tests:
+To make sure this app actually would be possible to develop, I split up my design verification into three steps:
 1. Being able to retrieve text files from the phones system
 1. Being able to parse through the file in the phone
 1. Being able to create a pdf dynamically
 
-For the first test, I figured out that every android system has a sms database in there internal directory. However, in order to access the directory, you need to be able to root your Android phone. Thankfully, the emulator I was using was pre rooted but I figured out how to root your phone regardless using an app called Magisk. See Textidence Full Documentation for more info. I then used a react native component called 'react-native-sqlite-storage' to access this database. However, I was never able to fully get this part working as even though I would put the correct file directory, it would always pull from a default directory. I tried different solutions such as changing security permissions:     
-<uses-permission android:name="android.permission.INTERNET" />
-<uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" />
-<uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" />
-<uses-permission android:name="android.permission.READ_SMS" />
-however I still had no luck. If I had to go back, I would have tried to create this app in Android Studio itself. As I wanted to create the app using React Native, I may have been able to access this db if I created the app in Android Studio's editor. Besides this drawback, I can access the database to the phone directly using adb shell commands also seen in the Textidence Full Documentation tab.
+For the first test, I figured out that every android system has a sms database in there internal directory. However, in order to access the directory, you need to be able to root your Android phone. Thankfully, the emulator I was using was pre rooted but I figured out how to root your phone regardless using an app called Magisk. See Textidence Full Documentation for more info. I then used a react native component called 'react-native-sqlite-storage'. Using there openDatabase function, I was able to open a database file ready for SQLite commands. Through this process I learned that inorder to open a file, you need to change some permission settings in the xml file of your device. See image below:
+
+![Permission](https://github.com/jmklamut/TextToPDF/assets/60929205/705edf68-bb5a-4134-acfa-8a8d5263d8fb)
 
 For the second test, I figured out how
 
 
 ## Design Implementation
+
 
 - Provide an overview of the overall system.
 - List all relevant subcomponents developed/used.
@@ -50,6 +48,13 @@ For the second test, I figured out how
 
 - Provide a brief summary of your project.
 - Discuss conclusions and changes for future design iterations.
+
+ However, I was never able to fully get this part working as even though I would put the correct file directory, it would always pull from a default directory. I tried different solutions such as changing security permissions:     
+<uses-permission android:name="android.permission.INTERNET" />
+<uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" />
+<uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" />
+<uses-permission android:name="android.permission.READ_SMS" />
+however I still had no luck. If I had to go back, I would have tried to create this app in Android Studio itself. As I wanted to create the app using React Native, I may have been able to access this db if I created the app in Android Studio's editor. Besides this drawback, I can access the database to the phone directly using adb shell commands also seen in the Textidence Full Documentation tab.
 
 ## Final Presentation
 
