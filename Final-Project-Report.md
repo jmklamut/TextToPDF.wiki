@@ -20,11 +20,11 @@ To make sure this app actually would be possible to develop, I split up my desig
 1. Being able to parse through the file in the phone
 1. Being able to create a pdf dynamically
 
-For the first test, I figured out that every android system has a sms database in there internal directory. However, in order to access the directory, you need to be able to root your Android phone. Thankfully, the emulator I was using was pre rooted but I figured out how to root your phone regardless using an app called Magisk. See Textidence Full Documentation for more info. I then used a react native component called 'react-native-sqlite-storage'. Using there openDatabase function, I was able to open a database file ready for SQLite commands. Through this process I learned that inorder to open a file, you need to change some permission settings in the xml file of your device. See image below:
+For the first step, I figured out that every android system has a sms database in there internal directory. However, in order to access the directory, you need to be able to root your Android phone. Thankfully, the emulator I was using was pre rooted but I figured out how to root your phone regardless using an app called Magisk. See Textidence Full Documentation for more info. I then used a react native component called 'react-native-sqlite-storage'. Using there openDatabase function, I was able to open a database file ready for SQLite commands. I confirmed this by printing the file success statement in the terminal. Through this process I learned that in order to open a file, you need to change some permission settings in the xml file of your device(see image). Once I figure out how to open database files, I went onto the next step of the preliminary design.
 
 ![Permission](https://github.com/jmklamut/TextToPDF/assets/60929205/705edf68-bb5a-4134-acfa-8a8d5263d8fb)
 
-For the second test, I figured out how
+For the second step, I tested being able to parse through a database. I learned that by also using 'react-native-sqlite-storage', you can write SQLite commands in a react native component. So for testing, I first started w
 
 
 ## Design Implementation
