@@ -1,15 +1,7 @@
-- As the train model I want to be able to know the statuses of the right and left doors.  
+- As the Textidence App, I want to be able to read in the database file
 
-   -COS: the train controller shall be able to accurately send the status of whether a door is open or not.   
+   - COS: the Textidence App needs to parse the through the file to extract the info
 
-- As the train model I want to be able to know the statuses of both the internal and external lights.  
+- As the Textidence App, I want to be able to read in the phone number 
 
-   - COS: the train controller shall be able to accurately send the status of either light system to the train model.  
-
-- As the train model I want to be able to know the commanded power that will be output to the motors.  
-
-   - COS: the train controller shall be able to enter in values which will be able to accurately calculate the commanded power and send it to the train model. 
-
-- As the train model I want to be able to know the status of the emergency brake and the service brake.  
-
-   - COS: the train controller shall be able to accurately send the status of both brake systems.  
+   - COS: the Textidence App needs a phone number to extract that specific data 
