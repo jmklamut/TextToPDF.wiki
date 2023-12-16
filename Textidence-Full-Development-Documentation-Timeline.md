@@ -90,6 +90,7 @@ Upon execution, the generatePdf function filters through the JSON content obtain
 
 Using "react-native-html-to-pdf", the app achieves a streamlined and efficient process of transforming user-selected data into a structured PDF document. The app will then display the pdf after generation for sharing or downloading. Furthermore, the pdf will be stored in the phones file system.<br>
 
-
 ![dynamic html](https://github.com/jmklamut/TextToPDF/assets/60929205/a5eb3476-7522-4b96-a41e-cf40b6dff591)
 ![pdf generated](https://github.com/jmklamut/TextToPDF/assets/60929205/ddd1f430-decd-4e3e-8cf9-7008272b45b9)
+
+
