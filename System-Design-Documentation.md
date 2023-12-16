@@ -20,7 +20,8 @@
       4.5.1[Textidence-UI](#textidence-ui)<br>
   4.6 [Interaction-Viewpoint](#interaction-viewpoint)<br>
       4.6.1[Sequence-Diagram](#sequence-diagram)<br>
-
+  4.7 [Algorithm-Viewpoint](#algorithm-viewpoint)<br>
+      4.7.1[Textidence-Algorithms-and-Computational-Table](#textidence-algorithms-and-computational-table)<br>
 
 
 # 1. Introduction
