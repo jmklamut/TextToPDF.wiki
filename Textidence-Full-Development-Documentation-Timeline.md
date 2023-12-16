@@ -58,10 +58,28 @@ After this you can use SQlite3 by typing "sqlite3 (db file)". Using sqlite3, I w
 
 ![textaccess](https://github.com/jmklamut/TextToPDF/assets/60929205/72917320-7c51-40dd-a9bc-f482767659c8)
 
-## Parsing
-
-After retrieving the file using react-native-sqlite-storage, the next step is to parse through the database file. We can do this by using some react-native components. Using the react-native-sqlite-storage, we can execute sqlite commands in db files in a React Native component. Due to the fact that the sms db file compose of multiple tables, we have to specify which table we want the info from. After looking in the file manually, all the info that would be relative for a court case is in the SMS table. Therefore, we execute "Select * From SMS;". The next logical step is to store this info. To do this, I created an empty list. As I parse through the database file, I push each row into the list. I then set this list to a global json varibale for the app to use anywhere in the program.
+I actually open the db file in a react enviroment, I used react-native-sqlite-storage to open the database using the openDataBase function that comes with the library. I created a separate class for this See phone below. 
 
 ![JSON](https://github.com/jmklamut/TextToPDF/assets/60929205/ba8907ff-49de-4a95-9ddd-0a1f14a2629a)
+
+## Parsing
+
+After retrieving the file using react-native-sqlite-storage, the next step is to parse through the database file. We can do this by using some react-native components. Using the react-native-sqlite-storage, we can execute sqlite commands in db files in a React Native component. Due to the fact that the sms db file compose of multiple tables, we have to specify which table we want the info from. After looking in the file manually, all the info that would be relative for a court case is in the SMS table. Therefore, we execute "Select * From SMS;". The next logical step is to store this info. To do this, I created an empty list. As I parse through the database file, I push each row into the list. I then set this list to a global json varibale for the app to use anywhere in the program. I put this component called a useEffect which is a React function that executes only once at the beginning of the application.
+
+![useEffect](https://github.com/jmklamut/TextToPDF/assets/60929205/1dd36857-eb90-4452-9d83-667f21261d6f)
+
+## Creating the UI
+
+Know that I have the json content, my next step was to create a UI. I created the UI using an html element displayed in the return function of the App.tsx class.
+
+The top section of the app introduces a blue-colored title area, proudly displaying the app's name, "TEXTIDENCE," in white Oswald font which I had to download from a third party. This compelling title is nestled within a black rectangular background featuring rounded corners. Commanding 20% of the screen height, the title section serves as a visually distinctive header, adding an element of sophistication to the overall layout.
+
+Directly below the title section lies a button container housing the key action button, labeled "Generate PDF." This button, with its light blue background, applied padding, and rounded corners, is centered within the container. In react, I had to use a TouchableOpacity element and set the onPress property to the function I called handleButtonClick which generates the pdf.
+
+An integral component of the user interface, the Dropdown element, allowing users to select a phone number from the loaded SMS data. I found this dropdown component from an outside source in npm called react-native-element-dropdown. The container requires a changing element in its value and onChange properties. This is were I took advantage of React's useState function which is essentially a changing variable. 
+
+All of these elements are styled using the stylesheets which are css snippets for html components. This allows flexibility between different elements.
+
+![Interface](https://github.com/jmklamut/TextToPDF/assets/60929205/7a77e6ee-172e-4c2f-ba2c-47a4dae4b42d)
 
 
