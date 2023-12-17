@@ -16,15 +16,16 @@ You can find a high level description of this App by looking through the rest of
 ## Preliminary Design Verification
 
 To make sure this app actually would be possible to develop, I split up my design verification into four steps:
-1. Being able to retrieve text files from the phones system
+1. Being able to read a db file system on your device and accessing your phones internal files
 1. Being able to parse through the file in the phone
 1. Being able to create a pdf dynamically
+1. Creating the UI elements
 
-For the first step, I figured out that every android system has a sms database in there internal directory. However, in order to access the directory, you need to be able to root your Android phone. Thankfully, the emulator I was using was pre rooted but I figured out how to root your phone regardless using an app called Magisk. See Textidence Full Documentation for more info. I then used a react native component called 'react-native-sqlite-storage'. Using there openDatabase function, I was able to open a database file ready for SQLite commands. I confirmed this by printing the file success statement in the terminal. Through this process I learned that in order to open a file, you need to change some permission settings in the xml file of your device(see image). Once I figure out how to open database files, I went onto the next step of the preliminary design.<br>
+For the first step, I figured out that you can use adb shell to access android internal files. However, in order to access the directory, you need to be able to root your Android phone. Thankfully, the emulator I was using was pre rooted but I figured out how to root your phone regardless using an app called Magisk. See Textidence Full Documentation for more info. I then used the adb shell to access the text message files directly from the terminal using sqlite3 and read in the file information using sqlite3 commands. Through this process I learned that in order to open a file, you need to change some permission settings in the xml file of your device(see image). Once I figure out how to open database files using the terminal, I went onto the next step of the preliminary design.<br>
 
 ![Permission](https://github.com/jmklamut/TextToPDF/assets/60929205/705edf68-bb5a-4134-acfa-8a8d5263d8fb)
 
-For the second step, I tested being able to parse through a database. I learned that by also using 'react-native-sqlite-storage', you can write SQLite commands in a react native component. I tested this component by taking a db file and printing the content of the db file after every function until I go the result I wanted. As seen in the photo, I parsed through every the file and print out every line. Once I printed the values I printed where as expected, I moved onto the third step of the preliminary design.<br>
+For the second step, I tested being able to parse through a database. I learned that by using 'react-native-sqlite-storage', you can write SQLite commands in a react native component. I tested this component by taking a db file and printing the content of the db file after every function until I got the result I wanted. As seen in the photo, I parsed through the file and print out every line. Once I confirmed the printed values were as expected, I moved onto the third step of the preliminary design.<br>
 
 ![test db](https://github.com/jmklamut/TextToPDF/assets/60929205/71e2059c-45cd-41e0-b55f-e114fff3af0a)
 ![JSON](https://github.com/jmklamut/TextToPDF/assets/60929205/418e0101-dcfb-46d9-a37d-a64e935a3c89)
@@ -47,12 +48,21 @@ All of the libraries I used for this project are located at this website here: h
 
 ## Design Implementation
 
+After designing some of the individual software components, it was time to put them all together to create the whole app. As seen in the rest of my github documentation, I have already provided design documentation however I will write a high level explanation of my code here as well.
 
-- Provide an overview of the overall system.
-- List all r
-- elevant subcomponents developed/used.
-- Discuss notable aspects of your design or design practices.
-- Explain your design process and challenges faced.
+The code initializes state variables using the useState hook to manage SMS data (jsonContent) and the selected phone number (selectedValue). The useEffect hook is utilized to fetch SMS entries from the local database when the component mounts. The useEffect function only runs once when the App is opened or reloaded.
+
+Inside the useEffect function, a db variable is constructed from the function provided from the dService tsx class. The class utilizing the react-native-sqlite-storage library. The enablePromise(true) statement is used to configure the SQLite database to enhance the readability of the file and leverages promises. A promise in typescript is an object that represents an operation that hasn't completed yet but is expected in the future. Subsequently, the module defines a function named getDBConnection, marked as asynchronous with the async keyword, indicating its return as a promise. The primary purpose of this function is to establish a connection to the SQLite database. Within the getDBConnection function, the openDatabase function is used to retrieve a db file in a specific directory in the android file system. In this case it is retrieving the data "mmssms.db" file from "/data/data/com.android.providers.telephony/databases/". The openDatabase function is crucial for initiating the database connection process. I will ultimately have problems with this part of my project. A further explanation is provided in the Design Testing section of this page. In the getDBConnection are also a success and error handling system that either prints an error or prints a a successful message to the console. Overall, the dService class has one function that returns a database file.
+
+Continuing after the db variable in the useEffect function, an empty 
+
+The core logic is in the generatePDF function, where the SMS data is filtered based on the selected phone number provided by the selectedVaule element. The filtered data is then dynamically incorporated into an HTML template, and this HTML content is converted to a PDF using the RNHTMLtoPDF library. The generated PDF file is then presented to the user with options to cancel or open the file. The openPDF function uses the react-native-file-viewer library to open and view the generated PDF.
+
+Additionally, a dropdown component (Dropdown from react-native-element-dropdown) is implemented to allow the user to select a specific phone number. The selected number is stored in the state variable selectedValue.
+
+The UI consists of a title section with a blue background, a "Generate PDF" button, and a dropdown menu for selecting phone numbers. The styling is done using a combination of inline styles and a separate StyleSheet object.
+
+In summary, the code creates a React Native application that interacts with a local database, generates PDF reports based on user-selected criteria, and provides a simple and intuitive user interface for these operations.
 
 ## Design Testing
 
