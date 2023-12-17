@@ -58,9 +58,16 @@ Inside the useEffect function, a db variable is constructed from the function pr
 
 Continuing after the db variable in the useEffect function, an empty list is created to hold all of the data values when parsing through the db file. The following transcation function opens SQL commands on the db file and the executeSql function executes a SQL command. In this project, the command is "SELECT * FROM SMS" retrieves all data from the SMS table in the db file. The results of the command are then looped through inserting each of the rows into in the previously mentioned empty list. If no errors where encountered, the list is set to the jsonContent through the setJsonContent useState. If an error was found, a message prints to the terminal. 
 
+![useEffect](https://github.com/jmklamut/TextToPDF/assets/60929205/f4a6dc01-922b-4441-aa19-b7daa4a61c5a)
+
 The core logic is in the generatePDF function, where the SMS data is filtered based on the selected phone number provided by the selectedVaule element. The data is filtered through the filter function which takes the jsonContent as a parent, and the selectedVaule, only when it is equal to the address field, as a parameter. The filtered data is then dynamically incorporated into an HTML template(using a map and join function), and this HTML content is converted to a PDF using the RNHTMLtoPDF library. The generated PDF file is then presented to the user with options to cancel or open the file through an React alert element. The openPDF function uses the react-native-file-viewer library to open and view the generated PDF. The file generated incorporates the phone number in the title of the pdf also using the selectedValue.
 
+![pdf generated](https://github.com/jmklamut/TextToPDF/assets/60929205/f3e2ebca-060a-4b3d-975b-178d2c299b90)
+![dynamic html](https://github.com/jmklamut/TextToPDF/assets/60929205/dc9aa2b2-dda3-414a-837a-35a63f727320)
+![Open PDF](https://github.com/jmklamut/TextToPDF/assets/60929205/8a232d4f-c7c8-456c-94b4-61b8bd0341cf)
+
 The UI consists of a title section with a blue background, a "Generate PDF" button, and a dropdown menu for selecting phone numbers. The styling is done using a combination of inline styles and a separate StyleSheet object. All of the html is in the return function of the overall App class. When the class is called as a function using the () => {} notation, the html is generated on the Android device. 
+
 
 Inside the html component is a TouchableOpacity element which acts as a button. When pressed, the element runs the handleButtonClick function which has some print statements for testing purposes and, more importantly, runs the generatePDF() function previously discussed.
 
