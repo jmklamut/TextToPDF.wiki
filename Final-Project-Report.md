@@ -48,7 +48,7 @@ All of the libraries I used for this project are located at this website here: h
 
 ## Design Implementation
 
-After designing some of the individual software components, it was time to put them all together to create the whole app. As seen in the rest of my github documentation, I have already provided design documentation however I will write a high level explanation of my code here as well.
+After designing some of the individual software components, it was time to put them all together to create the whole app. As seen in the rest of my github documentation, I have already provided design documentation however I will write a high level explanation of my code here as well. We are looking at the App.tsx file in for reference. 
 
 The code initializes state variables using the useState hook to manage SMS data (jsonContent) and the selected phone number (selectedValue). The useEffect hook is utilized to fetch SMS entries from the local database when the component mounts. The useEffect function only runs once when the App is opened or reloaded.
 
@@ -56,13 +56,13 @@ Inside the useEffect function, a db variable is constructed from the function pr
 
 Continuing after the db variable in the useEffect function, an empty list is created to hold all of the data values when parsing through the db file. The following transcation function opens SQL commands on the db file and the executeSql function executes a SQL command. In this project, the command is "SELECT * FROM SMS" retrieves all data from the SMS table in the db file. The results of the command are then looped through inserting each of the rows into in the previously mentioned empty list. If no errors where encountered, the list is set to the jsonContent through the setJsonContent useState. If an error was found, a message prints to the terminal. 
 
-The core logic is in the generatePDF function, where the SMS data is filtered based on the selected phone number provided by the selectedVaule element. The filtered data is then dynamically incorporated into an HTML template, and this HTML content is converted to a PDF using the RNHTMLtoPDF library. The generated PDF file is then presented to the user with options to cancel or open the file. The openPDF function uses the react-native-file-viewer library to open and view the generated PDF.
+The core logic is in the generatePDF function, where the SMS data is filtered based on the selected phone number provided by the selectedVaule element. The data is filtered through the filter function which takes the jsonContent as a parent, and the selectedVaule, only when it is equal to the address field, as a parameter. The filtered data is then dynamically incorporated into an HTML template(using a map and join function), and this HTML content is converted to a PDF using the RNHTMLtoPDF library. The generated PDF file is then presented to the user with options to cancel or open the file through an React alert element. The openPDF function uses the react-native-file-viewer library to open and view the generated PDF. The file generated incorporates the phone number in the title of the pdf also using the selectedValue.
 
-Additionally, a dropdown component (Dropdown from react-native-element-dropdown) is implemented to allow the user to select a specific phone number. The selected number is stored in the state variable selectedValue.
+The UI consists of a title section with a blue background, a "Generate PDF" button, and a dropdown menu for selecting phone numbers. The styling is done using a combination of inline styles and a separate StyleSheet object. All of the html is in the return function of the overall App class. When the class is called as a function using the () => {} notation, the html is generated on the Android device. 
 
-The UI consists of a title section with a blue background, a "Generate PDF" button, and a dropdown menu for selecting phone numbers. The styling is done using a combination of inline styles and a separate StyleSheet object.
+Inside the html component is a TouchableOpacity element which acts as a button. When pressed, the element runs the handleButtonClick function which has some print statements for testing purposes and, more importantly, runs the generatePDF() function previously discussed.
 
-In summary, the code creates a React Native application that interacts with a local database, generates PDF reports based on user-selected criteria, and provides a simple and intuitive user interface for these operations.
+Additionally, a dropdown component (Dropdown from react-native-element-dropdown) is implemented to allow the user to select a specific phone number. The dropdown is populated using the jsonContent and setting the value and label of the drop down to the addresses of the json component. This data is stored in dropdownData and used when implementing the dropdown in the return html element. The selected number is stored in the state variable selectedValue.
 
 ## Design Testing
 
