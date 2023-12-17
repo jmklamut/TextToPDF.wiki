@@ -66,24 +66,22 @@ Additionally, a dropdown component (Dropdown from react-native-element-dropdown)
 
 ## Design Testing
 
-- Write a summary of testing results from the final prototype.
+When testing the whole app, the testing plan was pretty straight forward. First up was to make sure each component was working individually through console output, and then put it all together. I was never able to pull a file from the correct location when using the openDatabase command in the dService class. It would always pull from a default directory. If I had to go back, I would have tried to create this app in Android Studio itself. As I wanted to create the app using React Native, I may have been able to access this db if I created the app in Android Studio's editor. This way I would have been able to use the android.database.sqlite.SQLiteDatabase library. Besides this drawback, I can access the database to the phone directly using adb shell commands also seen in the Textidence Full Documentation tab. So for now I am just manually copying and pasting the file from "/data/data/com.android.providers.telephony/databases/mmssms.db" to the default directory that the openDatabase function is using through the terminal with cp commands. 
+
 - Explain the test plan, procedures, and outcomes.
 - Include photos of the assembled prototype and testing results.
 - Document the debugging process and challenges.
 - Address any unsuccessful attempts and how you remedied them.
 - Include references to demonstration videos.
 
+
+
 ## Summary, Conclusions and Future Work
 
 - Provide a brief summary of your project.
 - Discuss conclusions and changes for future design iterations.
 
- However, I was never able to fully get this part working as even though I would put the correct file directory, it would always pull from a default directory. I tried different solutions such as changing security permissions:     
-<uses-permission android:name="android.permission.INTERNET" />
-<uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" />
-<uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" />
-<uses-permission android:name="android.permission.READ_SMS" />
-however I still had no luck. If I had to go back, I would have tried to create this app in Android Studio itself. As I wanted to create the app using React Native, I may have been able to access this db if I created the app in Android Studio's editor. Besides this drawback, I can access the database to the phone directly using adb shell commands also seen in the Textidence Full Documentation tab.
+
 
 ## Final Presentation
 
