@@ -56,6 +56,8 @@ The code initializes state variables using the useState hook to manage SMS data 
 
 Inside the useEffect function, a db variable is constructed from the function provided from the dService tsx class. The class utilizing the react-native-sqlite-storage library. The enablePromise(true) statement is used to configure the SQLite database to enhance the readability of the file and leverages promises. A promise in typescript is an object that represents an operation that hasn't completed yet but is expected in the future. Subsequently, the module defines a function named getDBConnection, marked as asynchronous with the async keyword, indicating its return as a promise. The primary purpose of this function is to establish a connection to the SQLite database. Within the getDBConnection function, the openDatabase function is used to retrieve a db file in a specific directory in the android file system. In this case it is retrieving the data "mmssms.db" file from "/data/data/com.android.providers.telephony/databases/". The openDatabase function is crucial for initiating the database connection process. I will ultimately have problems with this part of my project. A further explanation is provided in the Design Testing section of this page. In the getDBConnection are also a success and error handling system that either prints an error or prints a a successful message to the console. Overall, the dService class has one function that returns a database file.
 
+![DService](https://github.com/jmklamut/TextToPDF/assets/60929205/854a6933-29a0-4efa-836f-724ec61eb0be)
+
 Continuing after the db variable in the useEffect function, an empty list is created to hold all of the data values when parsing through the db file. The following transcation function opens SQL commands on the db file and the executeSql function executes a SQL command. In this project, the command is "SELECT * FROM SMS" retrieves all data from the SMS table in the db file. The results of the command are then looped through inserting each of the rows into in the previously mentioned empty list. If no errors where encountered, the list is set to the jsonContent through the setJsonContent useState. If an error was found, a message prints to the terminal. 
 
 ![useEffect](https://github.com/jmklamut/TextToPDF/assets/60929205/f4a6dc01-922b-4441-aa19-b7daa4a61c5a)
@@ -64,18 +66,23 @@ The core logic is in the generatePDF function, where the SMS data is filtered ba
 
 ![pdf generated](https://github.com/jmklamut/TextToPDF/assets/60929205/f3e2ebca-060a-4b3d-975b-178d2c299b90)
 ![dynamic html](https://github.com/jmklamut/TextToPDF/assets/60929205/dc9aa2b2-dda3-414a-837a-35a63f727320)
-![Open PDF](https://github.com/jmklamut/TextToPDF/assets/60929205/8a232d4f-c7c8-456c-94b4-61b8bd0341cf)
+![openPDFcode](https://github.com/jmklamut/TextToPDF/assets/60929205/11748b4c-9405-4151-9360-b384ae08ddb1)
+
 
 The UI consists of a title section with a blue background, a "Generate PDF" button, and a dropdown menu for selecting phone numbers. The styling is done using a combination of inline styles and a separate StyleSheet object. All of the html is in the return function of the overall App class. When the class is called as a function using the () => {} notation, the html is generated on the Android device. 
-
 
 Inside the html component is a TouchableOpacity element which acts as a button. When pressed, the element runs the handleButtonClick function which has some print statements for testing purposes and, more importantly, runs the generatePDF() function previously discussed.
 
 Additionally, a dropdown component (Dropdown from react-native-element-dropdown) is implemented to allow the user to select a specific phone number. The dropdown is populated using the jsonContent and setting the value and label of the drop down to the addresses of the json component. This data is stored in dropdownData and used when implementing the dropdown in the return html element. The selected number is stored in the state variable selectedValue.
 
+![dropdown](https://github.com/jmklamut/TextToPDF/assets/60929205/282d4e49-a519-44df-ad2c-df2e4050952c)
+
 ## Design Testing
 
 When testing the whole app, the testing plan was pretty straight forward. I had already wrote all the code for the app and made sure each element worked by testing them individually during the preliminary design. I ran into one major problem though. I was never able to pull a file from the correct location when using the openDatabase command in the dService class. It would always pull from the default android phone directory. When testing the component, I had previously put in a copy of the mmssms.db into the directory to see if I could open the file(which I did, this can be seen in the Textidence Full Documentation page). I didn't realized I wasn't pulling form the right directory until I tested my full app. I sent a text message to the phone to see if an updated pdf would be generated, but to my surprise it was the same pdf. Besides this drawback, I can access the database to the phone directly using adb shell commands also seen in the Textidence Full Documentation tab. So for now I am just manually copying and pasting the file from "/data/data/com.android.providers.telephony/databases/mmssms.db" to the default directory that the openDatabase function is using through the terminal with cp commands. To fix this problem, I would have tried to create this app in Android Studio itself. As I wanted to create the app using React Native in Visual Studios, I may have been able to access this db if I created the app in Android Studio's editor. This way I would have been able to use the android.database.sqlite.SQLiteDatabase library which works better for android virtual devices. After doing some more research into the problem, I learned that using a different Android Virtual Device, an older model, could fix this problem or an actual android device may be the solution. Which leaves the possibility that this app could work on an real android. The reason it would work better on an actual android phone/different or older Android Virtual Device is due to the fact that openDatabase function my not be able to find the "/data/data/com.android.providers.telephony/databases/" in newer models so it is just auto pulling from the default directory.
+
+![UI](https://github.com/jmklamut/TextToPDF/assets/60929205/dea022d9-d282-41c5-8ba7-0c8b9882dc3b)
+![cp](https://github.com/jmklamut/TextToPDF/assets/60929205/ac612a64-8a0e-4fb7-a0fb-eceb4f4c9dc4)
 
 ## Summary, Conclusions and Future Work
 
