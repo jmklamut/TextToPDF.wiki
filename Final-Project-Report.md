@@ -35,7 +35,10 @@ For the third step of the preliminary design, I tested being able to generate a 
 ![pdfshowing](https://github.com/jmklamut/TextToPDF/assets/60929205/0f1a9f03-a35a-4c56-a2c2-47a44a2dca1a)
 ![Open PDF](https://github.com/jmklamut/TextToPDF/assets/60929205/a514a66c-6009-4d32-9a00-6fab5c37bdae)
 
-The last step of the preliminary design was to make sure all the UI components were working correctly. This part was mostly figuring out how to work with style sheets, dropdowns by manually changing margins or setting the position of every element. After a couple hours though I had the UI complete. One of the more difficult task was importing the Oswald font I used for the "Textidence" title text(at least with my Typescript experience). I had to change some data in the json file for typescript to file the correct file. For the dropdown, I used an npm dropdown library called 'react-native-dropdown-element'. I first used a set of dummy data at first, and created there example dropdown to make sure it would work in my html element. 
+The last step of the preliminary design was to make sure all the UI components were working correctly. This part was mostly figuring out how to work with style sheets, and a dropdown component by manually changing margins or setting the position of every element. After a couple hours though I had the UI complete. One of the more difficult task was importing the Oswald font I used for the "Textidence" title text(at least with my Typescript experience). I had to change to add the assest to the App's json file to get it working. For the dropdown, I used an npm dropdown library called 'react-native-dropdown-element'. I first used a set of dummy data, and created a example dropdown that was provided in the libraries website. Once I got this dropdown working and styled to fit the app, I added the actual phone numbers in the json to it.
+
+![dropdown_test](https://github.com/jmklamut/TextToPDF/assets/60929205/17ea7cc5-64ed-47da-a853-d6cebeaf1ba0)
+![Test Dropdown](https://github.com/jmklamut/TextToPDF/assets/60929205/e303aad1-50b6-4259-ace7-79725007ba15)
 
 
 All of the libraries I used for this project are located at this website here: https://www.npmjs.com/
