@@ -91,6 +91,5 @@ As a project that started out as a request from a friend, I have achieved the ba
 
 ## Final Presentation
 
-- Choose between an in-person demonstration or a recorded video presentation.
-- Clearly state the requirements for each option.
-- Emphasize that the recorded presentation should be comprehensive.
+- Demo of the App: https://www.youtube.com/watch?v=JNjz83FBkKE
+- Final Presentation: https://www.youtube.com/watch?v=vZHW39qmO3Q
