@@ -25,13 +25,12 @@ For the first step, I figured out that you can use adb shell to access android i
 
 
 ![Permission](https://github.com/jmklamut/TextToPDF/assets/60929205/705edf68-bb5a-4134-acfa-8a8d5263d8fb)
+![textaccess](https://github.com/jmklamut/TextToPDF/assets/60929205/87c47bd0-534f-4247-b44e-e26f237a4708)
 
 For the second step, I tested being able to parse through a database. I learned that by using 'react-native-sqlite-storage', you can write SQLite commands in a react native component. I tested this component by taking a db file and printing the content of the db file after every function until I got the result I wanted. As seen in the photo, I parsed through the file and print out every line. Once I confirmed the printed values were as expected, I moved onto the third step of the preliminary design.<br>
 
 ![test db](https://github.com/jmklamut/TextToPDF/assets/60929205/71e2059c-45cd-41e0-b55f-e114fff3af0a)
-![JSON](https://gith
-![textaccess](https://github.com/jmklamut/TextToPDF/assets/60929205/87c47bd0-534f-4247-b44e-e26f237a4708)
-ub.com/jmklamut/TextToPDF/assets/60929205/418e0101-dcfb-46d9-a37d-a64e935a3c89)
+![JSON](https://github.com/jmklamut/TextToPDF/assets/60929205/418e0101-dcfb-46d9-a37d-a64e935a3c89)
 
 For the third step of the preliminary design, I tested being able to generate a pdf file. Using the "react-native-html-to-pdf" library, I created a simple pdf by using the provided functions defined in the library. I also wanted to show the pdf to the user once it was generated so I found an additional npm called 'react-native-file-viewer'. With this library, I created a function that opens the pdf once it is generated. These functions utilities error catching so whenever something went wrong I was informed of the error. This is how I found out that on Android devices 11+ a mime type must be specified for this library to work. To get around this, I specified the type on in the android device xml. 
 
